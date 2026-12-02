@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+ae9aaf9baece6097831c45b500587058862a6e2c27e1b97daaece0e958d858d1  sc_chaturbate_recommended_win_lin_v1.0.0.zip
+ab85b65b47bbcbcb9bf0ae00376aa5ee3770f1693321fb7e7b1d9b2b2fc50e6c  install_chaturbate_recommended.ps1
